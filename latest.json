@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "tag_name": "v2.17-19",
+  "tag_name": "v2.18-20",
   "draft": false,
   "prerelease": false,
   "assets": [
     {
-      "name": "De-Letra-2.17-v19.apk",
-      "size": 62045,
-      "digest": "sha256:ac1017a0a86bf950cd4621ec7b699cae4f0b4b28ad43ab980f6886d8ffb8a33e",
+      "name": "De-Letra-2.18-v20.apk",
+      "size": 62042,
+      "digest": "sha256:95936ae4d35e4a6bf2c2bbdffa75289cb7d2e08d4dda94fe1bfdfc6f283aa729",
       "state": "uploaded",
-      "browser_download_url": "https://github.com/GabrielRbro/de-letra-downloads/releases/download/v2.17-19/De-Letra-2.17-v19.apk"
+      "browser_download_url": "https://github.com/GabrielRbro/de-letra-downloads/releases/download/v2.18-20/De-Letra-2.18-v20.apk"
     }
   ]
 }
